@@ -6,18 +6,18 @@ Welcome to the OSMbot wiki!
 * [[Getting Telegram]]
 
 # Commands
-## Customization and Info Commands
+### Customization and Info Commands
 * [[settings]]
 * [[help]]
 * [[legend]]
 * [[about]]
 
-## Basic Commands
+### Basic Commands
 * [[search]]
 * [[nearest]]
 * [[map]]
 
-## Advanced Commands
+### Advanced Commands
 * [[details]]
 * [[raw]]
 

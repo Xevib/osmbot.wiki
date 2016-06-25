@@ -13,7 +13,7 @@ Welcome to the OSMbot wiki!
 * [[/about - OSMbot credits|about]]
 
 ### Basic Commands
-* [[search]]
+* [[/search - Search in OSM|search]]
 * [[nearest]]
 * [[map]]
 

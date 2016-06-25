@@ -7,10 +7,10 @@ Welcome to the OSMbot wiki!
 
 # Commands
 ### Customization and Info Commands
-* [[settings]]
-* [[help]]
-* [[legend]]
-* [[about]]
+* [[/settings - Configure OSMbot|settings]]
+* [[/help - Commands in OSMbot|help]]
+* [[/legend - Emojis for each key=value|legend]]
+* [[/about - OSMbot credits|about]]
 
 ### Basic Commands
 * [[search]]

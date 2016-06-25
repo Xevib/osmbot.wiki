@@ -18,8 +18,8 @@ Welcome to the OSMbot wiki!
 * [[/map - Receive an OSM map|map]]
 
 ### Advanced Commands
-* [[details]]
-* [[raw]]
+* [[/details - Info with OSM ID|details]]
+* [[/raw - All raw data with OSM ID|raw]]
 
 # Inline mode
 * [[How to use OSMbot inline]]

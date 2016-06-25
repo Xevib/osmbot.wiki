@@ -1,1 +1,1 @@
-# help - Commands in OSMbot
+# /help - Commands in OSMbot

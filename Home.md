@@ -14,8 +14,8 @@ Welcome to the OSMbot wiki!
 
 ### Basic Commands
 * [[/search - Search in OSM|search]]
-* [[nearest]]
-* [[map]]
+* [[/nearest - POIs near you|nearest]]
+* [[/map - Receive an OSM map|map]]
 
 ### Advanced Commands
 * [[details]]

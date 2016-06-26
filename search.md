@@ -30,4 +30,4 @@ Results are different, but both can find Slovenija (country).
 
 This is the same search system that uses the official OpenStreetMap webpage: www.openstreetmap.org .
 
-Results show and emoji if the key=value for the result is defined in [typeemoji.py](https://github.com/Xevib/osmbot/blob/master/bot/typeemoji.py).
+Results show an emoji if the key=value for the result is defined in [typeemoji.py](https://github.com/Xevib/osmbot/blob/master/bot/typeemoji.py).

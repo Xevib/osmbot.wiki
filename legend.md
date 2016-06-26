@@ -6,7 +6,7 @@ This command is very simple. If you type **/legend**, you receive a list of emoj
 ## How to use
 The complete list of emojis and key=value has two problems:
 * You receive a large message
-* There are an Easter Egg on Telegram when one message has more than fifty emojis.
+* There is an Easter Egg on Telegram  for Android when one message has more than fifty emojis.
 
 You can filter the results adding a key on the command:
 ```

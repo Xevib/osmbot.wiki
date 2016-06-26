@@ -22,7 +22,7 @@ And also you can type part of filter:
 ```
 
 ## Screenshots
-![](http://wiki.openstreetmap.org/w/images/b/bb/Legend.jpg)
+<img src="http://wiki.openstreetmap.org/w/images/b/bb/Legend.jpg" width="250">
 
 ## How it works
 The file [typeemoji.py](https://github.com/Xevib/osmbot/blob/master/bot/typeemoji.py) contains the list of key=values and its emoji. For emojis we use codification in Bytes (UTF-8), please see this list: http://apps.timwhitlock.info/emoji/tables/unicode .

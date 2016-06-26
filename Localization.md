@@ -11,6 +11,7 @@ Please see the [[/settings - Configure OSMbot|settings]] page on this wiki.
 Now, team managers of project in Transifex will accept your request, and send you a invitation to join to the language translators team.
 
 * **Begin the translation**: Go to «Languages» on left menu, select your language, click on «osmbot.pot» and then on «Translate» button. That's all.
+* ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/GHS-pictogram-exclam.svg/30px-GHS-pictogram-exclam.svg.png) **IMPORTANT:** You can translate words in **<** **>** like <**search_term**>. But it's very important don't translate commands: words that begin with **/**, like **/search**, **/map**, **/settings**, **/nearest**, etc.
 
 * <img src="http://wiki.openstreetmap.org/w/images/f/f1/Request_languages.png" width="700">
 

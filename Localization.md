@@ -5,6 +5,14 @@
 2. **Request the language**: Select option «Languages» on left menu and then click the button «Request language».
 3. **Select the language** in the list of available languages and click on «Request» button.
 
+Now, team managers of project in Transifex will accept your request, and send you a invitation to join to the language translators team.
+
+* **Begin the translation**: Go to «Languages» on left menu, select your language, click on «osmbot.pot» and then on «Translate» button. That's all.
+
+## Use of strings
+* Strings for translate are used in the Telegram bot. You can see how they work in [«templates» directory](https://github.com/Xevib/osmbot/tree/master/bot/templates) on the code. One bot message can be created with two or more strings. One example [here](https://github.com/Xevib/osmbot/blob/master/bot/templates/send_location_message.md).
+* The last four strings are used on StoreBot webpage: https://storebot.me/bot/osmbot . 
+
 ## State of translations
 Languages with icon ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png), now are working on @OSMbot (6/25/16).
 

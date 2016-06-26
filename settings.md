@@ -11,3 +11,5 @@ Type **/settings** and options will appear on Telegram. Now you can try your opt
 ```
 /settings
 ```
+## Screenshots
+<img src="http://wiki.openstreetmap.org/w/images/d/d0/Language_osmbot.jpg" width="250">

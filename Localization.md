@@ -37,17 +37,17 @@ Languages with icon ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e
 * ![80%](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Progress_bar_80.svg/70px-Progress_bar_80.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/20px-Flag_of_Russia.svg.png) Russian
 * ![50%](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Progress_bar_50.svg/70px-Progress_bar_50.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/20px-Flag_of_Hungary.svg.png) Hungarian
 * ![40%](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Progress_bar_40.svg/70px-Progress_bar_40.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Portugal.svg/20px-Flag_of_Portugal.svg.png) Portuguese
-* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/200px-Flag_of_Saudi_Arabia.svg.png) Arabic
-* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Japanese
+* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/20px-Flag_of_Saudi_Arabia.svg.png) Arabic
+* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/20px-Flag_of_Japan.svg.png) Japanese
 * ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Acoli
-* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Albanian
-* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Danish
-* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Finnish
-* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Greek
-* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Indonesian
+* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/20px-Flag_of_Albania.svg.png) Albanian
+* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/20px-Flag_of_Denmark.svg.png) Danish
+* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/20px-Flag_of_Finland.svg.png) Finnish
+* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/20px-Flag_of_Greece.svg.png) Greek
+* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/20px-Flag_of_Indonesia.svg.png) Indonesian
 * ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Korean
 * ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Spanish (Latin America)
-* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Slovak
+* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Flag_of_Slovakia.svg/20px-Flag_of_Slovakia.svg.png) Slovak
 * ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Uzbek
 
 ## Progress bars

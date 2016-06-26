@@ -14,4 +14,4 @@ You can filter the results adding a key on the command:
 ``` 
 
 ## How it works
-The file [typeemoji.py](https://github.com/Xevib/osmbot/blob/master/bot/typeemoji.py) contains the list of key:values and its emoji. For emojis we use codification in Bytes (UTF-8), please see this list: http://apps.timwhitlock.info/emoji/tables/unicode .
+The file [typeemoji.py](https://github.com/Xevib/osmbot/blob/master/bot/typeemoji.py) contains the list of key=values and its emoji. For emojis we use codification in Bytes (UTF-8), please see this list: http://apps.timwhitlock.info/emoji/tables/unicode .

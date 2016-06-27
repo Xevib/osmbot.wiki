@@ -28,7 +28,7 @@ Even you can type something like this (Slovenija in Persian):
 And you get the same result: Slovenija.
 
 ### Better results
-You can use **commas** for better results. Simple example, if you want to search **Central Park in New York**you can type:
+You can use **commas** for better results. Simple example, if you want to search **Central Park in New York**, you can type:
 ```
 /search central park
 ```

@@ -4,14 +4,14 @@
 
 ## How to use
 ### Simple search
-You can type the command search with words to search (search term). It isn't necessary to type the first letter for places in capital letters:
+You can type the command search with words to search (search term). It isn't necessary to type the first letter for places in capital letters. If you want to search **New York**, you can type:
 ```
 /search new york
 ```
 Returns results for «New York».
 
 ### Searches and languages
-OpenStreetMap database is multingual, some places are tagged in more than one language. In this case, you can search in the language that you want. If you are searching for Slovenia country, you can type:
+OpenStreetMap database is multingual, some places are tagged in more than one language. In this case, you can search in the language that you want. If you are searching for **Slovenia** country, you can type:
 ```
 /search Slovenia
 ```

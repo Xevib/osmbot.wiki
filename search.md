@@ -21,7 +21,25 @@ Or you also can type:
 ```
 Results are different, but both can find Slovenija (country).
 
+Even you can type something like this (Slovenija in Persian):
+```
+/search اسلوونی
+```
+And you get the same result: Slovenija.
+
 ### Better results
+You can use **commas** for better results. Simple example, if you want to search **Central Park in New York**you can type:
+```
+/search central park
+```
+Yo get some results for «Central Park» in USA, UK and China. You can get better results typing:
+```
+/search central park, usa
+```
+Now, all the results are for United States of America. But you can get a better result typing:
+```
+/search central park, manhattan, usa
+```
 
 ## Screenshots
 

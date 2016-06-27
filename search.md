@@ -1,6 +1,7 @@
 # /search - Search in OSM
 
 ## Description
+With this command you can search OpenStreetMap data in Nominatim, at most ten results.
 
 ## How to use
 ### Simple search

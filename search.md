@@ -33,7 +33,7 @@ You can use **commas** for better results. Simple example, if you want to search
 ```
 /search central park
 ```
-Yo get some results for «Central Park» in USA, UK and China. You can get better results typing:
+But will get some results for «Central Park» in USA, UK and China. You can get better results typing:
 ```
 /search central park, usa
 ```

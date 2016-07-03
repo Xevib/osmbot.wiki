@@ -51,7 +51,7 @@ Following this link, you receive a message with relevant tags. Please see the [[
 * <_OSM_type_> refers to [three elements in OpenStreetMap](http://wiki.openstreetmap.org/wiki/Elements): ![](http://wiki.openstreetmap.org/w/images/thumb/7/76/Osm_element_node.svg/15px-Osm_element_node.svg.png) **nod** (node), ![way](http://wiki.openstreetmap.org/w/images/thumb/e/ee/Osm_element_way.svg/15px-Osm_element_way.svg.png) ![closed way](http://wiki.openstreetmap.org/w/images/thumb/3/38/Osm_element_closedway.svg/15px-Osm_element_closedway.svg.png) ![area](http://wiki.openstreetmap.org/w/images/thumb/e/e6/Osm_element_area.svg/15px-Osm_element_area.svg.png) **way** or ![](http://wiki.openstreetmap.org/w/images/thumb/4/48/Osm_element_relation.svg/15px-Osm_element_relation.svg.png) **rel** (relation).
 * <_OSM_ID_> refers to unique number to identify an element in OpenStreetMap.
 
-### /phone<_OSM_ID_>
+### /phone<_OSM_type_><_OSM_ID_>
 Following this link, you receive a message with phone number. We get phone number from the value in [key:phone](http://wiki.openstreetmap.org/wiki/Key:phone) in OpenStreetMap. If everything it's OK, in smartphones you can press over the phone number to call.
 
 ## Screenshots

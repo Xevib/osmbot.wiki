@@ -26,4 +26,4 @@ Welcome to the OSMbot wiki!
 
 # Contributions
 * [[Localization]]
-* [[Add language]]
+* [[Add/Update language]]

@@ -15,7 +15,7 @@ Now, team managers of project in Transifex will accept your request, and send yo
 
 * <img src="http://wiki.openstreetmap.org/w/images/f/f1/Request_languages.png" width="700">
 
-* Make a pull request with new language, see how to on [[«Add/update language»|Add-update-language]] (for developers). 
+* **Make a pull request** with new/updated language, see how to on [[«Add/update language»|Add-update-language]] (for developers). 
 
 ## Use of strings
 * Strings for translate are used in the Telegram bot. You can see how they work in [«templates» directory](https://github.com/Xevib/osmbot/tree/master/bot/templates) on the code. One bot message can be created with two or more strings. One example [here](https://github.com/Xevib/osmbot/blob/master/bot/templates/send_location_message.md).

@@ -44,3 +44,11 @@
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/97/71/9771e12ca6329e686113cf4d1495abe2.png" width="20"> - Shows the value for key [male:*](http://wiki.openstreetmap.org/wiki/Key:male).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/d1/59/d159e7b7a8f6f0a8328ce208db1f57d6.png" width="20"> - Shows the value for key [female=*](http://wiki.openstreetmap.org/wiki/Key:female).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/79/1c/791c910cca876b34dd0b87b856af5c94.png" width=20"> - Shows the value for key [unisex=*](http://wiki.openstreetmap.org/wiki/Key:unisex).
+
+### Info VI
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/e8/e6/e8e63fbea8551ac533563f060b288cbc.png" width="20"> - Shows the data in keys [population=*](http://wiki.openstreetmap.org/wiki/Key:population) and [population:date=*](http://wiki.openstreetmap.org/wiki/Key:population).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/36/0c/360cc3327b81568eca02a5eea89f7d9b.png" width="20"><img src="" width="20"> - Shows the value for key [ele=*](http://wiki.openstreetmap.org/wiki/Key:ele).
+
+### Info VII
+* <img src="" width="20">
+* <img src="" width="20">

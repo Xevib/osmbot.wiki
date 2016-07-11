@@ -6,11 +6,27 @@
 
 ## Info in details message
 ### Info I (only in countries, [admin_level=2](http://wiki.openstreetmap.org/wiki/Tag:boundary%3Dadministrative#admin_level))
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/f9/6d/f96d8e4e63ac6047758d593c41b6af7d.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/db/40/db40b90186e898fbad7384a0c1209b66.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/46/2b/462b6ba35a4c91836ecbd49dec87a268.png" width="20"> - Shows the continent where the country is, in translated text from key [is_in:continent](http://wiki.openstreetmap.org/wiki/Key:is_in).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/0d/dd/0dddcfba0cc0b146b4d4daefa8b15f4b.png" width="20"> - Shows a link for Wikimedia Commons flag image. The key in OSM is flag=*. 
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/f9/6d/f96d8e4e63ac6047758d593c41b6af7d.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/db/40/db40b90186e898fbad7384a0c1209b66.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/46/2b/462b6ba35a4c91836ecbd49dec87a268.png" width="20"> - Shows the continent where the country is, in translated text from key [is_in:continent=*](http://wiki.openstreetmap.org/wiki/Key:is_in).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/0d/dd/0dddcfba0cc0b146b4d4daefa8b15f4b.png" width="20"> - Shows a link for Wikimedia Commons flag image. The key in OSM is flag=*.
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/ba/58/ba589601a3c6bd08b3dd24a6e01ca405.png" width="20"> - Shows the value for key [currency=*](http://wiki.openstreetmap.org/wiki/Key:currency).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/e2/ae/e2ae3fbb797cd0f6acd989012d88a311.png" width="20"> - Shows the value for key [timezone=*](http://wiki.openstreetmap.org/wiki/Key:timezone).
+
 
 ### Info II
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/4b/d4/4bd4eef2e016e0e731adfd4bce01e26a.png" width="20"> - Shows the value of the key [addr:full](http://wiki.openstreetmap.org/wiki/Key:addr).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/4b/d4/4bd4eef2e016e0e731adfd4bce01e26a.png" width="20"> - Shows the value for the key [addr:full=*](http://wiki.openstreetmap.org/wiki/Key:addr).
 
 ### Info III
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/23/3d/233d517b860f0aa185da2aed93fbe1da.png" width="20"> - Shows the values for [addr:street, addr:housenumber, addr:housename, addr:city, addr:postcode, addr:district, addr:suburb, addr:province, addr:state and addr:country](http://wiki.openstreetmap.org/wiki/Key:addr) (in this order).
+
+### Info IV
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/9c/ae/9caeec5f11cf26a686536f387877f2df.png" width="20"> - Shows the values for [ref=*](http://wiki.openstreetmap.org/wiki/Key:ref).
+
+### Info V
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/0e/46/0e467e6540da67b516e4008b09e51e5e.png" width="20"> - Shows the values for keys [phone=*](http://wiki.openstreetmap.org/wiki/Key:phone) and [contact:phone=*](http://wiki.openstreetmap.org/wiki/Key:contact).
+* <img src="" width="20"> - Shows
+* <img src="" width="20"> - Shows
+* <img src="" width="20"> - Shows
+* <img src="" width="20"> - Shows
+* <img src="" width="20"> - Shows
+* <img src="" width="20"> - Shows
+* <img src="" width="20"> - Shows

@@ -7,7 +7,7 @@
 ## Info in details message
 ### Info I (only in countries, [admin_level=2](http://wiki.openstreetmap.org/wiki/Tag:boundary%3Dadministrative#admin_level))
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/f9/6d/f96d8e4e63ac6047758d593c41b6af7d.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/db/40/db40b90186e898fbad7384a0c1209b66.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/46/2b/462b6ba35a4c91836ecbd49dec87a268.png" width="20"> - Shows the continent where the country is, in translated text from key [is_in:continent=*](http://wiki.openstreetmap.org/wiki/Key:is_in).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/0d/dd/0dddcfba0cc0b146b4d4daefa8b15f4b.png" width="20"> - Shows a link for Wikimedia Commons flag image. The key in OSM is flag=*.
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/0d/dd/0dddcfba0cc0b146b4d4daefa8b15f4b.png" width="20"> - Shows a link for Wikimedia Commons flag image. The key in OSM is [flag=*]().
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/ba/58/ba589601a3c6bd08b3dd24a6e01ca405.png" width="20"> - Shows the value for key [currency=*](http://wiki.openstreetmap.org/wiki/Key:currency).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/e2/ae/e2ae3fbb797cd0f6acd989012d88a311.png" width="20"> - Shows the value for key [timezone=*](http://wiki.openstreetmap.org/wiki/Key:timezone).
 
@@ -34,3 +34,6 @@
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/68/cf/68cfeb85990b3b70ec7ace2799c603b1.png" width="20"> - Shows the value for key [beds=*](http://wiki.openstreetmap.org/wiki/Key:beds).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/01/ad/01adc45a08e796991fc740bc8b576850.png" width="20"> - Shows the value for key [toilets=*](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dtoilets).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/c2/ac/c2acf72025e32c618ede65db686d2218.png" width="20"> - Shows the value for key [wheelchair=*](http://wiki.openstreetmap.org/wiki/Key:wheelchair).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/01/ad/01adc45a08e796991fc740bc8b576850.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/c2/ac/c2acf72025e32c618ede65db686d2218.png" width="20"> - Shows the value for key [toilets:wheelchair](http://wiki.openstreetmap.org/wiki/Key:toilets:wheelchair).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/1c/e9/1ce945f364719c92f31d1d3a359a213f.png" width=20"> - Shows the value for key [dogs=*]().
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/28/fd/28fdb0f2484625057bf1fbb31e3d9c9a.png" width="20"> - Shows the value for key [smoking=*](http://wiki.openstreetmap.org/wiki/Key:smoking).

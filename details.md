@@ -23,9 +23,9 @@
 
 ### Info V
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/0e/46/0e467e6540da67b516e4008b09e51e5e.png" width="20"> - Shows the values for keys [phone=*](http://wiki.openstreetmap.org/wiki/Key:phone) and [contact:phone=*](http://wiki.openstreetmap.org/wiki/Key:contact).
-* <img src="" width="20"> - Shows
-* <img src="" width="20"> - Shows
-* <img src="" width="20"> - Shows
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/88/b7/88b7ff5231da0ed737b75431838e64cc.png" width="20"> - Shows the values for keys [phone=*](http://wiki.openstreetmap.org/wiki/Key:phone) and [contact:fax=*](http://wiki.openstreetmap.org/wiki/Key:contact).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/4f/be/4fbe8b8445664253650cb40ccafb351b.png" width="20"> - Shows the values for keys [email=*](http://wiki.openstreetmap.org/wiki/Key:email) and [contact:email=*](http://wiki.openstreetmap.org/wiki/Key:contact).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/db/40/db40b90186e898fbad7384a0c1209b66.png" width="20"> - Shows the values for keys [website=*](http://wiki.openstreetmap.org/wiki/Key:website) and [contact:website=*](http://wiki.openstreetmap.org/wiki/Key:contact).
 * <img src="" width="20"> - Shows
 * <img src="" width="20"> - Shows
 * <img src="" width="20"> - Shows

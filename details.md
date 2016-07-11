@@ -26,7 +26,7 @@
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/88/b7/88b7ff5231da0ed737b75431838e64cc.png" width="20"> - Shows the values for keys [phone=*](http://wiki.openstreetmap.org/wiki/Key:phone) and [contact:fax=*](http://wiki.openstreetmap.org/wiki/Key:contact).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/4f/be/4fbe8b8445664253650cb40ccafb351b.png" width="20"> - Shows the values for keys [email=*](http://wiki.openstreetmap.org/wiki/Key:email) and [contact:email=*](http://wiki.openstreetmap.org/wiki/Key:contact).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/db/40/db40b90186e898fbad7384a0c1209b66.png" width="20"> - Shows the values for keys [website=*](http://wiki.openstreetmap.org/wiki/Key:website) and [contact:website=*](http://wiki.openstreetmap.org/wiki/Key:contact).
-* <img src="" width="20"> - Shows
-* <img src="" width="20"> - Shows
-* <img src="" width="20"> - Shows
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/9c/99/9c9962be511897c3b3ac524e69b58187.png" width="20"> - Shows the value for key [opening_hours=*](http://wiki.openstreetmap.org/wiki/Key:opening_hours).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/dd/a8/dda83c2f603a722724f7503f10e71f7e.png" width="20"> - Shows the value for key [internet_access](http://wiki.openstreetmap.org/wiki/Key:internet_access).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/dd/a8/dda83c2f603a722724f7503f10e71f7e.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/3b/0e/3b0e2cd901fc112badc158ed4b9bff32.png" width="20"> - Shows the value for key [internet_access:fee=*](http://wiki.openstreetmap.org/wiki/Key:internet_access).
 * <img src="" width="20"> - Shows

@@ -47,8 +47,8 @@
 
 ### Info VI
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/e8/e6/e8e63fbea8551ac533563f060b288cbc.png" width="20"> - Shows the data in keys [population=*](http://wiki.openstreetmap.org/wiki/Key:population) and [population:date=*](http://wiki.openstreetmap.org/wiki/Key:population).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/36/0c/360cc3327b81568eca02a5eea89f7d9b.png" width="20"><img src="" width="20"> - Shows the value for key [ele=*](http://wiki.openstreetmap.org/wiki/Key:ele).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/36/0c/360cc3327b81568eca02a5eea89f7d9b.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/bf/65/bf65142e3a417da50d3b0982a7d2b28c.png" width="20"> - Shows the value for key [ele=*](http://wiki.openstreetmap.org/wiki/Key:ele).
 
 ### Info VII
-* <img src="" width="20">
-* <img src="" width="20">
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/86/08/86083d6ab63531c44baaa4b07395ba20.png" width="20"> - Shows a link to Wikidata from the key [wikidata=*](http://wiki.openstreetmap.org/wiki/Wikidata).
+* <img src="http://emojipedia-us.s3.amazonaws.com/cache/5a/99/5a9912fb595ff86142ce2bcd3df67c34.png" width="20"> - Shows a link to Wikipedia from the key [wikipedia=*](http://wiki.openstreetmap.org/wiki/Key:wikipedia).

@@ -1,8 +1,15 @@
 # /details - Info with OSM ID
 
 ## Description
+This command returns data info in OpenStreetMap tags for one element.
 
 ## How to use
+For execute this command, you need to type:
+```
+/details<OSM_type><OSM_ID>
+```
+* <_OSM_type_> refers to [three elements in OpenStreetMap](http://wiki.openstreetmap.org/wiki/Elements): ![](http://wiki.openstreetmap.org/w/images/thumb/7/76/Osm_element_node.svg/15px-Osm_element_node.svg.png) **nod** (node), ![way](http://wiki.openstreetmap.org/w/images/thumb/e/ee/Osm_element_way.svg/15px-Osm_element_way.svg.png) ![closed way](http://wiki.openstreetmap.org/w/images/thumb/3/38/Osm_element_closedway.svg/15px-Osm_element_closedway.svg.png) ![area](http://wiki.openstreetmap.org/w/images/thumb/e/e6/Osm_element_area.svg/15px-Osm_element_area.svg.png) **way** or ![](http://wiki.openstreetmap.org/w/images/thumb/4/48/Osm_element_relation.svg/15px-Osm_element_relation.svg.png) **rel** (relation).
+* <_OSM_ID_> refers to unique number to identify an element in OpenStreetMap.
 
 ## Info in details message
 ### Info I (only in countries, [admin_level=2](http://wiki.openstreetmap.org/wiki/Tag:boundary%3Dadministrative#admin_level))
@@ -52,3 +59,6 @@
 ### Info VII
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/86/08/86083d6ab63531c44baaa4b07395ba20.png" width="20"> - Shows a link to Wikidata from the key [wikidata=*](http://wiki.openstreetmap.org/wiki/Wikidata).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/5a/99/5a9912fb595ff86142ce2bcd3df67c34.png" width="20"> - Shows a link to Wikipedia from the key [wikipedia=*](http://wiki.openstreetmap.org/wiki/Key:wikipedia).
+
+## How it works
+You can see the answer for this command in the file [details_message.md](https://github.com/Xevib/osmbot/blob/master/bot/templates/details_message.md) in the code. Templates are made with [Jinja2 (The Python Template Engine)](http://jinja.pocoo.org/), you can see how to use templates in [Template Designer Documentation](http://jinja.pocoo.org/docs/dev/templates/).

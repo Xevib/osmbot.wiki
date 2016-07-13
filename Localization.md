@@ -26,13 +26,13 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 
 |[Germanic](https://en.wikipedia.org/wiki/Germanic_languages)|[Romance](https://en.wikipedia.org/wiki/Romance_languages)|[Slavic](https://en.wikipedia.org/wiki/Slavic_languages)|Other|
 |------------------|-----------------|----------------|-----------------|
-|:keycap_ten: English :heavy_check_mark: **source**|:keycap_ten: Asturian :heavy_check_mark:|:keycap_ten: Czech :heavy_check_mark:|:keycap_ten: Chinese (HK) :heavy_check_mark:|
+|:keycap_ten: English:wrench: :heavy_check_mark:|:keycap_ten: Asturian :heavy_check_mark:|:keycap_ten: Czech :heavy_check_mark:|:keycap_ten: Chinese (HK) :heavy_check_mark:|
 |:keycap_ten: Dutch :heavy_check_mark:|:keycap_ten: Catalan :heavy_check_mark:|:keycap_ten: Polish :heavy_check_mark:|:keycap_ten: Chinese (TW) :heavy_check_mark:|
-|:keycap_ten: Swedish :heavy_check_mark:|:keycap_ten: Italian :heavy_check_mark:|:keycap_ten: Russian :heavy_check_mark:|:keycap_ten: Japanese :heavy_check_mark:|
-|:nine: German :heavy_check_mark:|:keycap_ten: Spanish :heavy_check_mark:|:keycap_ten: Slovak :heavy_check_mark:|:keycap_ten: Persian (IR) :heavy_check_mark:|
-|:zero: Danish|:nine: French :heavy_check_mark:|:keycap_ten: Ukrainian :heavy_check_mark:|:keycap_ten: Vietnamese :heavy_check_mark:|
-| |:nine: Galician :heavy_check_mark:| |:nine: Basque :heavy_check_mark:|
-| |:eight: Portuguese (BR)| |:five: Hungarian|
+|:keycap_ten: Swedish :heavy_check_mark:|:keycap_ten: Italian :heavy_check_mark:|:keycap_ten: Russian :heavy_check_mark:|:keycap_ten: Hungarian|
+|:nine: German :heavy_check_mark:|:keycap_ten: Spanish :heavy_check_mark:|:keycap_ten: Slovak :heavy_check_mark:|:keycap_ten: Japanese :heavy_check_mark:|
+|:zero: Danish|:nine: French :heavy_check_mark:|:keycap_ten: Ukrainian :heavy_check_mark:|:keycap_ten: Persian (IR):bangbang: :heavy_check_mark:|
+| |:nine: Galician :heavy_check_mark:| |:keycap_ten: Vietnamese :heavy_check_mark:|
+| |:eight: Portuguese (BR)| |:nine: Basque :heavy_check_mark: |
 | |:four: Portuguese| |:two: Esperanto|
 | |:zero: Spanish (LA)| |:zero:  Arabic|
 | | | |:zero:  Acoli|
@@ -43,6 +43,9 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 | | | |:zero: Korean|
 | | | |:zero: Malayalam|
 | | | |:zero: Uzbek|
+
+* :wrench: : **source code**
+* :bangbang: : _Fixing RTL problems_ 
 
 <!--* ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - English ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png) **source language**
 * ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Asturian ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png)

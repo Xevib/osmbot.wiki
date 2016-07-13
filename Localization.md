@@ -24,25 +24,25 @@ Now, team managers of project in Transifex will accept your request, and send yo
 ## State of translations
 Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update: 7/13/16). You can view [languages that work now (in the code)](https://github.com/Xevib/osmbot/blob/master/bot/osmbot_blueprint.py#L22).
 
-|[Germanic languages](https://en.wikipedia.org/wiki/Germanic_languages)|[Romance languages](https://en.wikipedia.org/wiki/Romance_languages)|[Slavic languages](https://en.wikipedia.org/wiki/Slavic_languages)|Another languages|
+|[Germanic](https://en.wikipedia.org/wiki/Germanic_languages)|[Romance](https://en.wikipedia.org/wiki/Romance_languages)|[Slavic](https://en.wikipedia.org/wiki/Slavic_languages)|Other|
 |------------------|-----------------|----------------|-----------------|
-|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - English :heavy_check_mark: **source**|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Asturian :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Czech :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Chinese (HK) :heavy_check_mark:|
-|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Dutch :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Catalan :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Polish :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Chinese (TW) :heavy_check_mark:|
-|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Swedish :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Italian :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Russian :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Japanese :heavy_check_mark:|
-|![90%](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Progress_bar_90.svg/70px-Progress_bar_90.svg.png) - German :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Spanish :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Slovak :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Persian (IR) :heavy_check_mark: _(fix RTL)_|
-|![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Danish|![90%](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Progress_bar_90.svg/70px-Progress_bar_90.svg.png) - French :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Ukrainian :heavy_check_mark:|![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Vietnamese :heavy_check_mark:|
-| |![90%](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Progress_bar_90.svg/70px-Progress_bar_90.svg.png) - Galician :heavy_check_mark:| |![90%](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Progress_bar_90.svg/70px-Progress_bar_90.svg.png) - Basque :heavy_check_mark:|
-| |![80%](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Progress_bar_80.svg/70px-Progress_bar_80.svg.png) - Portuguese (BR)| |![50%](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Progress_bar_50.svg/70px-Progress_bar_50.svg.png) - Hungarian|
-| |![40%](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Progress_bar_40.svg/70px-Progress_bar_40.svg.png) - Portuguese| |![20%](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Progress_bar_20.svg/70px-Progress_bar_20.svg.png) - Esperanto|
-| |![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Spanish (LA)| |![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) -  Arabic|
-| | | |![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) -  Acoli|
-| | | |![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Albanian|
-| | | |![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Finnish|
-| | | |![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Greek|
-| | | |![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Indonesian|
-| | | |![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Korean|
-| | | |![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Malayalam|
-| | | |![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Uzbek|
+|:keycap_ten: English :heavy_check_mark: **source**|:keycap_ten: Asturian :heavy_check_mark:|:keycap_ten: Czech :heavy_check_mark:|:keycap_ten: Chinese (HK) :heavy_check_mark:|
+|:keycap_ten: Dutch :heavy_check_mark:|:keycap_ten: Catalan :heavy_check_mark:|:keycap_ten: Polish :heavy_check_mark:|:keycap_ten: Chinese (TW) :heavy_check_mark:|
+|:keycap_ten: Swedish :heavy_check_mark:|:keycap_ten: Italian :heavy_check_mark:|:keycap_ten: Russian :heavy_check_mark:|:keycap_ten: Japanese :heavy_check_mark:|
+|:nine: German :heavy_check_mark:|:keycap_ten: Spanish :heavy_check_mark:|:keycap_ten: Slovak :heavy_check_mark:|:keycap_ten: Persian (IR) :heavy_check_mark: _(fix RTL)_|
+|:zero: Danish|:nine: French :heavy_check_mark:|:keycap_ten: Ukrainian :heavy_check_mark:|:keycap_ten: Vietnamese :heavy_check_mark:|
+| |:nine: Galician :heavy_check_mark:| |:nine: Basque :heavy_check_mark:|
+| |:eight: Portuguese (BR)| |:five: Hungarian|
+| |:four: Portuguese| |:two: Esperanto|
+| |:zero: Spanish (LA)| |:zero:  Arabic|
+| | | |:zero:  Acoli|
+| | | |:zero: Albanian|
+| | | |:zero: Finnish|
+| | | |:zero: Greek|
+| | | |:zero: Indonesian|
+| | | |:zero: Korean|
+| | | |:zero: Malayalam|
+| | | |:zero: Uzbek|
 
 <!--* ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - English ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png) **source language**
 * ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Asturian ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png)
@@ -82,15 +82,15 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 * ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - Uzbek-->
 
 ## Progress bars
-![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png)
-![90%](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Progress_bar_90.svg/70px-Progress_bar_90.svg.png)
-![80%](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Progress_bar_80.svg/70px-Progress_bar_80.svg.png)
-![70%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_70.svg/70px-Progress_bar_70.svg.png)
-![60%](https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Progress_bar_60.svg/70px-Progress_bar_60.svg.png)
-![50%](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Progress_bar_50.svg/70px-Progress_bar_50.svg.png)
-![40%](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Progress_bar_40.svg/70px-Progress_bar_40.svg.png)
-![30%](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Progress_bar_30.svg/70px-Progress_bar_30.svg.png)
-![20%](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Progress_bar_20.svg/70px-Progress_bar_20.svg.png)
-![10%](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Progress_bar_10.svg/70px-Progress_bar_10.svg.png)
-![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png)
+* ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - :keycap_ten: 
+* ![90%](https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Progress_bar_90.svg/70px-Progress_bar_90.svg.png) - :nine:
+* ![80%](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Progress_bar_80.svg/70px-Progress_bar_80.svg.png) - :eight:
+* ![70%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_70.svg/70px-Progress_bar_70.svg.png) - :seven:
+* ![60%](https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Progress_bar_60.svg/70px-Progress_bar_60.svg.png) - :six:
+* ![50%](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Progress_bar_50.svg/70px-Progress_bar_50.svg.png) - :five:
+* ![40%](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Progress_bar_40.svg/70px-Progress_bar_40.svg.png) - :four:
+* ![30%](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Progress_bar_30.svg/70px-Progress_bar_30.svg.png) - :three:
+* ![20%](https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Progress_bar_20.svg/70px-Progress_bar_20.svg.png) - :two:
+* ![10%](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Progress_bar_10.svg/70px-Progress_bar_10.svg.png) - :one:
+* ![0%](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Progress_bar_0.svg/70px-Progress_bar_0.svg.png) - :zero:
 

@@ -22,13 +22,13 @@ Now, team managers of project in Transifex will accept your request, and send yo
 * The last four strings are used on StoreBot webpage: https://storebot.me/bot/osmbot . 
 
 ## State of translations
-Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update: 7/13/16). You can view [languages that work now (in the code)](https://github.com/Xevib/osmbot/blob/master/bot/osmbot_blueprint.py#L22).
+Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update: 7/14/16). You can view [languages that work now (in the code)](https://github.com/Xevib/osmbot/blob/master/bot/osmbot_blueprint.py#L22).
 
 |[Germanic](https://en.wikipedia.org/wiki/Germanic_languages)|[Romance](https://en.wikipedia.org/wiki/Romance_languages)|[Slavic](https://en.wikipedia.org/wiki/Slavic_languages)|Other|
 |------------------|-----------------|----------------|-----------------|
 |:keycap_ten: English:wrench: :heavy_check_mark:|:keycap_ten: Asturian :heavy_check_mark:|:keycap_ten: Czech :heavy_check_mark:|:keycap_ten: Chinese (HK) :heavy_check_mark:|
 |:keycap_ten: Dutch :heavy_check_mark:|:keycap_ten: Catalan :heavy_check_mark:|:keycap_ten: Polish :heavy_check_mark:|:keycap_ten: Chinese (TW) :heavy_check_mark:|
-|:keycap_ten: Swedish :heavy_check_mark:|:keycap_ten: Italian :heavy_check_mark:|:keycap_ten: Russian :heavy_check_mark:|:keycap_ten: Hungarian|
+|:keycap_ten: Swedish :heavy_check_mark:|:keycap_ten: Italian :heavy_check_mark:|:keycap_ten: Russian :heavy_check_mark:|:keycap_ten: Hungarian :heavy_check_mark:|
 |:nine: German :heavy_check_mark:|:keycap_ten: Spanish :heavy_check_mark:|:keycap_ten: Slovak :heavy_check_mark:|:keycap_ten: Japanese :heavy_check_mark:|
 |:zero: Danish|:nine: French :heavy_check_mark:|:keycap_ten: Ukrainian :heavy_check_mark:|:keycap_ten: Persian (IR):bangbang: :heavy_check_mark:|
 | |:nine: Galician :heavy_check_mark:| |:keycap_ten: Vietnamese :heavy_check_mark:|

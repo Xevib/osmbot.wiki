@@ -40,10 +40,10 @@ Following this link, you receive a message with all data tags in OSM. Please see
  * :unlock::racehorse: - Shows value for [horse=*](http://wiki.openstreetmap.org/wiki/Key:horse).
  * :unlock::bike: - Shows value for [bicycle=*](http://wiki.openstreetmap.org/wiki/Key:bicycle).
  * :unlock:<img src="http://emojipedia-us.s3.amazonaws.com/cache/c5/ca/c5caa83f029a1b4803504e2190bce6ec.png" width="20"> :car: :truck: :tractor: - Shows value for [motor_vehicle=*](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle).
- * :unlock:<img src="http://emojipedia-us.s3.amazonaws.com/cache/c5/ca/c5caa83f029a1b4803504e2190bce6ec.png" width="20"> - Shows value for [motorcycle=*](http://wiki.openstreetmap.org/wiki/Key:motorcycle).
- * :unlock::car: - Shows value for [motorcar=*](http://wiki.openstreetmap.org/wiki/Key:motorcar).
- * :unlock::truck: - Shows value for [hgv=*](http://wiki.openstreetmap.org/wiki/Key:access#Land-based_transportation).
- * :unlock::tractor: - Shows value for [agricultural=*](http://wiki.openstreetmap.org/wiki/Key:agricultural).
+   * :unlock:<img src="http://emojipedia-us.s3.amazonaws.com/cache/c5/ca/c5caa83f029a1b4803504e2190bce6ec.png" width="20"> - Shows value for [motorcycle=*](http://wiki.openstreetmap.org/wiki/Key:motorcycle).
+    * :unlock::car: - Shows value for [motorcar=*](http://wiki.openstreetmap.org/wiki/Key:motorcar).
+    * :unlock::truck: - Shows value for [hgv=*](http://wiki.openstreetmap.org/wiki/Key:access#Land-based_transportation).
+    * :unlock::tractor: - Shows value for [agricultural=*](http://wiki.openstreetmap.org/wiki/Key:agricultural).
  * :unlock::bus: - Shows value for [bus=*](http://wiki.openstreetmap.org/wiki/Key:psv).
  * :unlock::taxi: - Shows value for [taxi=*](http://wiki.openstreetmap.org/wiki/Key:psv).
  * :unlock::rotating_light: - Shows value for [emergency=*](http://wiki.openstreetmap.org/wiki/Key:access).

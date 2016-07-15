@@ -36,17 +36,17 @@ Following this link, you receive a message with all data tags in OSM. Please see
 * :oncoming_bus::heavy_division_sign::oncoming_automobile: - Shows the value for [lanes=*](http://wiki.openstreetmap.org/wiki/Key:lanes).
 * :no_entry_sign: - Shows value for [maxspeed=*](http://wiki.openstreetmap.org/wiki/Key:maxspeed).
 * :unlock: - Shows value for [access=*](http://wiki.openstreetmap.org/wiki/Key:access).
- * :unlock: - Shows value for [foot=*](http://wiki.openstreetmap.org/wiki/Key:foot).
- * :unlock: - Shows value for [horse=*](http://wiki.openstreetmap.org/wiki/Key:horse).
- * :unlock: - Shows value for [bicycle=*](http://wiki.openstreetmap.org/wiki/Key:bicycle).
+ * :unlock::walking: - Shows value for [foot=*](http://wiki.openstreetmap.org/wiki/Key:foot).
+ * :unlock::racehorse: - Shows value for [horse=*](http://wiki.openstreetmap.org/wiki/Key:horse).
+ * :unlock::bike: - Shows value for [bicycle=*](http://wiki.openstreetmap.org/wiki/Key:bicycle).
  * :unlock: - Shows value for [motor_vehicle=*](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle).
  * :unlock: - Shows value for [motorcycle=*](http://wiki.openstreetmap.org/wiki/Key:motorcycle).
  * :unlock: - Shows value for [motorcar=*](http://wiki.openstreetmap.org/wiki/Key:motorcar).
  * :unlock: - Shows value for [hgv=*](http://wiki.openstreetmap.org/wiki/Key:access#Land-based_transportation).
- * :unlock: - Shows value for [agricultural=*](http://wiki.openstreetmap.org/wiki/Key:agricultural).
- * :unlock: - Shows value for [bus=*](http://wiki.openstreetmap.org/wiki/Key:psv).
- * :unlock: - Shows value for [taxi=*](http://wiki.openstreetmap.org/wiki/Key:psv).
- * :unlock: - Shows value for [emergency=*](http://wiki.openstreetmap.org/wiki/Key:access).
+ * :unlock::tractor: - Shows value for [agricultural=*](http://wiki.openstreetmap.org/wiki/Key:agricultural).
+ * :unlock::bus: - Shows value for [bus=*](http://wiki.openstreetmap.org/wiki/Key:psv).
+ * :unlock::taxi: - Shows value for [taxi=*](http://wiki.openstreetmap.org/wiki/Key:psv).
+ * :unlock::rotating_light: - Shows value for [emergency=*](http://wiki.openstreetmap.org/wiki/Key:access).
 
 ### Info V
 * :telephone_receiver: - Shows the value for keys [phone=*](http://wiki.openstreetmap.org/wiki/Key:phone) and [contact:phone=*](http://wiki.openstreetmap.org/wiki/Key:contact).

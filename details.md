@@ -39,10 +39,10 @@ Following this link, you receive a message with all data tags in OSM. Please see
  * :unlock::walking: - Shows value for [foot=*](http://wiki.openstreetmap.org/wiki/Key:foot).
  * :unlock::racehorse: - Shows value for [horse=*](http://wiki.openstreetmap.org/wiki/Key:horse).
  * :unlock::bike: - Shows value for [bicycle=*](http://wiki.openstreetmap.org/wiki/Key:bicycle).
- * :unlock: - Shows value for [motor_vehicle=*](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle).
- * :unlock: - Shows value for [motorcycle=*](http://wiki.openstreetmap.org/wiki/Key:motorcycle).
- * :unlock: - Shows value for [motorcar=*](http://wiki.openstreetmap.org/wiki/Key:motorcar).
- * :unlock: - Shows value for [hgv=*](http://wiki.openstreetmap.org/wiki/Key:access#Land-based_transportation).
+ * :unlock:<img src="http://emojipedia-us.s3.amazonaws.com/cache/c5/ca/c5caa83f029a1b4803504e2190bce6ec.png" width="20"> :car: :truck: :tractor: - Shows value for [motor_vehicle=*](http://wiki.openstreetmap.org/wiki/Key:motor_vehicle).
+ * :unlock:<img src="http://emojipedia-us.s3.amazonaws.com/cache/c5/ca/c5caa83f029a1b4803504e2190bce6ec.png" width="20"> - Shows value for [motorcycle=*](http://wiki.openstreetmap.org/wiki/Key:motorcycle).
+ * :unlock::car: - Shows value for [motorcar=*](http://wiki.openstreetmap.org/wiki/Key:motorcar).
+ * :unlock::truck: - Shows value for [hgv=*](http://wiki.openstreetmap.org/wiki/Key:access#Land-based_transportation).
  * :unlock::tractor: - Shows value for [agricultural=*](http://wiki.openstreetmap.org/wiki/Key:agricultural).
  * :unlock::bus: - Shows value for [bus=*](http://wiki.openstreetmap.org/wiki/Key:psv).
  * :unlock::taxi: - Shows value for [taxi=*](http://wiki.openstreetmap.org/wiki/Key:psv).
@@ -74,7 +74,7 @@ Following this link, you receive a message with all data tags in OSM. Please see
 
 ### Info VI
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/e8/e6/e8e63fbea8551ac533563f060b288cbc.png" width="20"> - Shows the data in keys [population=*](http://wiki.openstreetmap.org/wiki/Key:population) and [population:date=*](http://wiki.openstreetmap.org/wiki/Key:population).
-* :arrow_up_down: :straight_ruler: - Shows the value for key [ele=*](http://wiki.openstreetmap.org/wiki/Key:ele).
+* :arrow_up_down::straight_ruler: - Shows the value for key [ele=*](http://wiki.openstreetmap.org/wiki/Key:ele).
 
 ### Info VII
 * :green_book: - Shows a link to Wikidata from the key [wikidata=*](http://wiki.openstreetmap.org/wiki/Wikidata).

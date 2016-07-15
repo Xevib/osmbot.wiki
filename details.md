@@ -39,15 +39,15 @@ Following this link, you receive a message with all data tags in OSM. Please see
 * :fax: - Shows the value for keys [phone=*](http://wiki.openstreetmap.org/wiki/Key:phone) and [contact:fax=*](http://wiki.openstreetmap.org/wiki/Key:contact).
 * :email: - Shows the value for keys [email=*](http://wiki.openstreetmap.org/wiki/Key:email) and [contact:email=*](http://wiki.openstreetmap.org/wiki/Key:contact).
 * :earth_africa: - Shows the value for keys [website=*](http://wiki.openstreetmap.org/wiki/Key:website) and [contact:website=*](http://wiki.openstreetmap.org/wiki/Key:contact).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/9c/99/9c9962be511897c3b3ac524e69b58187.png" width="20"> - Shows the value for key [opening_hours=*](http://wiki.openstreetmap.org/wiki/Key:opening_hours).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/dd/a8/dda83c2f603a722724f7503f10e71f7e.png" width="20"> - Shows the value for key [internet_access=*](http://wiki.openstreetmap.org/wiki/Key:internet_access).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/dd/a8/dda83c2f603a722724f7503f10e71f7e.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/3b/0e/3b0e2cd901fc112badc158ed4b9bff32.png" width="20"> - Shows the value for key [internet_access:fee=*](http://wiki.openstreetmap.org/wiki/Key:internet_access).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/a1/7e/a17e1add8fefd38df7260af6be51c040.png" width="20"> - Shows the data for key [stars=*](http://wiki.openstreetmap.org/wiki/Key:stars) with emojis: <img src="http://emojipedia-us.s3.amazonaws.com/cache/0c/56/0c566894a4885505b4653a49065d8e8c.png" width="20"> for stars and <img src="http://emojipedia-us.s3.amazonaws.com/cache/d7/1a/d71a0a0632199eacd815d249e0650ca9.png" width=20"> for superior classes.
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/2a/80/2a80a079191d67b5f01e8f19eb94942d.png" width="20"> - Shows the value for key [rooms=*](http://wiki.openstreetmap.org/wiki/Key:rooms).
+* :clock330: - Shows the value for key [opening_hours=*](http://wiki.openstreetmap.org/wiki/Key:opening_hours).
+* :signal_strength: - Shows the value for key [internet_access=*](http://wiki.openstreetmap.org/wiki/Key:internet_access).
+* :signal_strength::money_with_wings: - Shows the value for key [internet_access:fee=*](http://wiki.openstreetmap.org/wiki/Key:internet_access).
+* :eight_spoked_asterisk: - Shows the data for key [stars=*](http://wiki.openstreetmap.org/wiki/Key:stars) with emojis: :star: for stars and :heavy_plus_sign: for superior classes.
+* :key: - Shows the value for key [rooms=*](http://wiki.openstreetmap.org/wiki/Key:rooms).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/68/cf/68cfeb85990b3b70ec7ace2799c603b1.png" width="20"> - Shows the value for key [beds=*](http://wiki.openstreetmap.org/wiki/Key:beds).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/01/ad/01adc45a08e796991fc740bc8b576850.png" width="20"> - Shows the value for key [toilets=*](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dtoilets).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/c2/ac/c2acf72025e32c618ede65db686d2218.png" width="20"> - Shows the value for key [wheelchair=*](http://wiki.openstreetmap.org/wiki/Key:wheelchair).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/01/ad/01adc45a08e796991fc740bc8b576850.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/c2/ac/c2acf72025e32c618ede65db686d2218.png" width="20"> - Shows the value for key [toilets:wheelchair](http://wiki.openstreetmap.org/wiki/Key:toilets:wheelchair).
+* :wc: - Shows the value for key [toilets=*](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dtoilets).
+* :wheelchair: - Shows the value for key [wheelchair=*](http://wiki.openstreetmap.org/wiki/Key:wheelchair).
+* :wc::wheelchair: - Shows the value for key [toilets:wheelchair](http://wiki.openstreetmap.org/wiki/Key:toilets:wheelchair).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/1c/e9/1ce945f364719c92f31d1d3a359a213f.png" width=20"> - Shows the value for key [dogs=*]().
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/28/fd/28fdb0f2484625057bf1fbb31e3d9c9a.png" width="20"> - Shows the value for key [smoking=*](http://wiki.openstreetmap.org/wiki/Key:smoking).
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/cf/37/cf37721485841a80a9cdd4bf49116a7d.png" width=20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/6d/26/6d2636da3b9b216c228d5dee63741486.png" width="20"> - Shows the value for key [brand=*](http://wiki.openstreetmap.org/wiki/Key:brand).

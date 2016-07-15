@@ -48,23 +48,24 @@ Following this link, you receive a message with all data tags in OSM. Please see
 * :wc: - Shows the value for key [toilets=*](http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dtoilets).
 * :wheelchair: - Shows the value for key [wheelchair=*](http://wiki.openstreetmap.org/wiki/Key:wheelchair).
 * :wc::wheelchair: - Shows the value for key [toilets:wheelchair](http://wiki.openstreetmap.org/wiki/Key:toilets:wheelchair).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/1c/e9/1ce945f364719c92f31d1d3a359a213f.png" width=20"> - Shows the value for key [dogs=*]().
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/28/fd/28fdb0f2484625057bf1fbb31e3d9c9a.png" width="20"> - Shows the value for key [smoking=*](http://wiki.openstreetmap.org/wiki/Key:smoking).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/cf/37/cf37721485841a80a9cdd4bf49116a7d.png" width=20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/6d/26/6d2636da3b9b216c228d5dee63741486.png" width="20"> - Shows the value for key [brand=*](http://wiki.openstreetmap.org/wiki/Key:brand).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/cf/37/cf37721485841a80a9cdd4bf49116a7d.png" width=20"> - Shows the value for key [operator=*](http://wiki.openstreetmap.org/wiki/Key:operator).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/a6/ef/a6effd2e68dfaa4e9ce8148f6a8a24a1.png" width="20"> - Shows the value for key [cuisine=*](http://wiki.openstreetmap.org/wiki/Key:cuisine).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/e5/86/e586a84c8349eb29bcfeff079d0fad32.png" width=20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/82/b9/82b9214edbc6d7ab5e6bee8cc640908f.png" width="20"> - Shows the value for key [clothes=*](http://wiki.openstreetmap.org/wiki/Key:clothes).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/97/71/9771e12ca6329e686113cf4d1495abe2.png" width="20"> - Shows the value for key [male:*](http://wiki.openstreetmap.org/wiki/Key:male).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/d1/59/d159e7b7a8f6f0a8328ce208db1f57d6.png" width="20"> - Shows the value for key [female=*](http://wiki.openstreetmap.org/wiki/Key:female).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/79/1c/791c910cca876b34dd0b87b856af5c94.png" width=20"> - Shows the value for key [unisex=*](http://wiki.openstreetmap.org/wiki/Key:unisex).
+* :dog2: - Shows the value for key [dogs=*]().
+* :smoking: - Shows the value for key [smoking=*](http://wiki.openstreetmap.org/wiki/Key:smoking).
+* :briefcase::department_store: - Shows the value for key [brand=*](http://wiki.openstreetmap.org/wiki/Key:brand).
+* :briefcase: - Shows the value for key [operator=*](http://wiki.openstreetmap.org/wiki/Key:operator).
+* :egg: - Shows the value for key [cuisine=*](http://wiki.openstreetmap.org/wiki/Key:cuisine).
+* :necktie::womans_clothes: - Shows the value for key [clothes=*](http://wiki.openstreetmap.org/wiki/Key:clothes).
+* :mens: - Shows the value for key [male:*](http://wiki.openstreetmap.org/wiki/Key:male).
+* :womens: - Shows the value for key [female=*](http://wiki.openstreetmap.org/wiki/Key:female).
+* :restroom: - Shows the value for key [unisex=*](http://wiki.openstreetmap.org/wiki/Key:unisex).
 
 ### Info VI
 * <img src="http://emojipedia-us.s3.amazonaws.com/cache/e8/e6/e8e63fbea8551ac533563f060b288cbc.png" width="20"> - Shows the data in keys [population=*](http://wiki.openstreetmap.org/wiki/Key:population) and [population:date=*](http://wiki.openstreetmap.org/wiki/Key:population).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/36/0c/360cc3327b81568eca02a5eea89f7d9b.png" width="20"><img src="http://emojipedia-us.s3.amazonaws.com/cache/bf/65/bf65142e3a417da50d3b0982a7d2b28c.png" width="20"> - Shows the value for key [ele=*](http://wiki.openstreetmap.org/wiki/Key:ele).
+* :arrow_up_down: :straight_ruler: - Shows the value for key [ele=*](http://wiki.openstreetmap.org/wiki/Key:ele).
 
 ### Info VII
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/86/08/86083d6ab63531c44baaa4b07395ba20.png" width="20"> - Shows a link to Wikidata from the key [wikidata=*](http://wiki.openstreetmap.org/wiki/Wikidata).
-* <img src="http://emojipedia-us.s3.amazonaws.com/cache/5a/99/5a9912fb595ff86142ce2bcd3df67c34.png" width="20"> - Shows a link to Wikipedia from the key [wikipedia=*](http://wiki.openstreetmap.org/wiki/Key:wikipedia).
+* :green_book: - Shows a link to Wikidata from the key [wikidata=*](http://wiki.openstreetmap.org/wiki/Wikidata).
+* :ledger: - Shows a link to Wikipedia from the key [wikipedia=*](http://wiki.openstreetmap.org/wiki/Key:wikipedia).
 
 ## How it works
 You can see the answer for this command in the file [details_message.md](https://github.com/Xevib/osmbot/blob/master/bot/templates/details_message.md) in the code. Templates are made with [Jinja2 (The Python Template Engine)](http://jinja.pocoo.org/), you can see how to use templates in [Template Designer Documentation](http://jinja.pocoo.org/docs/dev/templates/).
+[Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com/).

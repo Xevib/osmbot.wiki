@@ -45,7 +45,7 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 | | | |:zero: Uzbek|
 
 * :wrench: : **source code**
-* :bangbang: : _Fixing RTL problems_ 
+* :bangbang: : _Fixing RTL problems_. See [«How to use Unicode controls for bidi text»](https://www.w3.org/International/questions/qa-bidi-unicode-controls). 
 
 <!--* ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - English ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png) **source language**
 * ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Asturian ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png)

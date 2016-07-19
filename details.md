@@ -80,6 +80,8 @@ Following this link, you receive a message with all data tags in OSM. Please see
 * :green_book: - Shows a link to Wikidata from the key [wikidata=*](http://wiki.openstreetmap.org/wiki/Wikidata).
 * :ledger: - Shows a link to Wikipedia from the key [wikipedia=*](http://wiki.openstreetmap.org/wiki/Key:wikipedia).
 
+## Screenshots
+
 ## How it works
 You can see the answer for this command in the file [details_message.md](https://github.com/Xevib/osmbot/blob/master/bot/templates/details_message.md) in the code. Templates are made with [Jinja2 (The Python Template Engine)](http://jinja.pocoo.org/), you can see how to use templates in [Template Designer Documentation](http://jinja.pocoo.org/docs/dev/templates/).
 [Emoji Cheat Sheet](http://www.emoji-cheat-sheet.com/).

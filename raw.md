@@ -14,7 +14,11 @@ For execute this command, you need to type:
 ## Raw data in OpenStreetMap
 If you go to [OpenStreetMap website](http://www.openstreetmap.org) and search something, when you select your search you can view all raw data in left border. This is an example for **Paris**, you can see it [here](http://www.openstreetmap.org/relation/7444).
 
-* <img src="http://wiki.openstreetmap.org/w/images/thumb/6/6a/Raw_paris.png/1000px-Raw_paris.png" width="700">
+<img src="http://wiki.openstreetmap.org/w/images/thumb/6/6a/Raw_paris.png/1000px-Raw_paris.png" width="700">
+
+At the end of tags, you can see **«Download XML»** link. This link shows all the tags for one element, the same that the command ```/raw```. You can see this example for Paris [here](http://www.openstreetmap.org/api/0.6/relation/7444).
+
+<img src="http://wiki.openstreetmap.org/w/images/thumb/3/3a/Raw_xml.png/1000px-Raw_xml.png" width="700">
 
 ## Screenshots
 

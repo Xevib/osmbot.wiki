@@ -16,7 +16,7 @@ If you go to [OpenStreetMap website](http://www.openstreetmap.org) and search so
 
 <img src="http://wiki.openstreetmap.org/w/images/thumb/6/6a/Raw_paris.png/1000px-Raw_paris.png" width="700">
 
-At the end of tags, you can see **«Download XML»** link. This link shows all the tags for one element, the same that the command ```/raw```. You can see this example for Paris [here](http://www.openstreetmap.org/api/0.6/relation/7444).
+At the end of tags, you can see **«Download XML»** link. This link shows all the tags for one element, the same that the command ```/raw```. You can see this example for **Paris** [here](http://www.openstreetmap.org/api/0.6/relation/7444).
 
 <img src="http://wiki.openstreetmap.org/w/images/thumb/3/3a/Raw_xml.png/1000px-Raw_xml.png" width="700">
 

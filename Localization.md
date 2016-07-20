@@ -45,7 +45,7 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 | | | |:zero: Uzbek|
 
 * :wrench: : **source language**
-* :arrow_left: RTL languages
+* :arrow_left: : RTL languages
 * :bangbang: : _Fixing RTL problems_
 
 ## How we fix RTL problems in code

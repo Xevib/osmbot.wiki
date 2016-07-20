@@ -1,7 +1,10 @@
 # /about - OSMbot credits
 
 ## Description
-Simple command to show info about @OSMbot in one message:
+Simple command to show info about @OSMbot in one message.
+
+## How to use
+Type:
 ```
 /about
 ```

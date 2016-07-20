@@ -8,3 +8,8 @@ In any private chats or groups, you can type:
 ```
 @OSMbot
 ```
+Now, will appear the text:
+```
+@OSMbot Search location in OSM
+```
+And a list of results appears over the text box.

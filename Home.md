@@ -22,7 +22,7 @@ Welcome to the OSMbot wiki!
 * [[/raw - All raw data with OSM ID|raw]]
 
 # Inline mode
-* [[How to use OSMbot inline]]
+* [[How to use OSMbot inline|inline]]
 
 # Contributions
 * [[Localization]]

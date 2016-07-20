@@ -44,11 +44,13 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 | | | |:zero: Malayalam|
 | | | |:zero: Uzbek|
 
+## Legend for languages table
+
 * :wrench: : **source language**
 * :arrow_left: : RTL languages
 * :bangbang: : _Fixing RTL problems_
 
-## Progress bars
+### Progress bars
 |Greater than 80%<br><blockquote>Can be added<br>on OSMbot</blockquote>|40-80%<br><blockquote>In progress,<br>need work</blockquote>|Less than 40%<br><blockquote>Can be removed<br>from Transifex</blockquote>|
 |----|----|----|
 |![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - :keycap_ten:|![70%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_70.svg/70px-Progress_bar_70.svg.png) - :seven:|![30%](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Progress_bar_30.svg/70px-Progress_bar_30.svg.png) - :three:|

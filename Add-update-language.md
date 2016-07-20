@@ -9,4 +9,4 @@ To add or update a new language you have to create a Pull request with:
 ``` bash
 msgfmt messages.po -o messages.mo
 ```
-3. If the language is new create a entry for the language on the variable avaible_languages with the **language : language code** on https://github.com/Xevib/osmbot/blob/master/bot/osmbot_blueprint.py#L22
+3. If the language is new create a entry for the language on the variable avaible_languages with the **language : language code** on https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L28

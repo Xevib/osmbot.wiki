@@ -47,6 +47,7 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 ## Legend for languages table
 
 * :wrench: : **source language**
+* :heavy_check_mark: : languages working on OSMbot
 * :arrow_left: : RTL languages
 * :bangbang: : _Fixing RTL problems_
 

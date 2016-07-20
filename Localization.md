@@ -30,7 +30,7 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 |:keycap_ten: Dutch :heavy_check_mark:|:keycap_ten: Catalan :heavy_check_mark:|:keycap_ten: Polish :heavy_check_mark:|:keycap_ten: Chinese (TW) :heavy_check_mark:|
 |:keycap_ten: Swedish :heavy_check_mark:|:keycap_ten: Italian :heavy_check_mark:|:keycap_ten: Russian :heavy_check_mark:|:keycap_ten: Hungarian :heavy_check_mark:|
 |:nine: German :heavy_check_mark:|:keycap_ten: Spanish :heavy_check_mark:|:keycap_ten: Slovak :heavy_check_mark:|:keycap_ten: Japanese :heavy_check_mark:|
-|:zero: Danish|:nine: French :heavy_check_mark:|:keycap_ten: Ukrainian :heavy_check_mark:|:keycap_ten: Persian (IR):bangbang: :heavy_check_mark:|
+|:zero: Danish|:nine: French :heavy_check_mark:|:keycap_ten: Ukrainian :heavy_check_mark:|:keycap_ten: Persian (IR):bangbang::arrow_left:  :heavy_check_mark:|
 | |:nine: Galician :heavy_check_mark:| |:keycap_ten: Vietnamese :heavy_check_mark:|
 | |:eight: Portuguese (BR)| |:nine: Basque :heavy_check_mark: |
 | |:four: Portuguese| |:two: Esperanto|
@@ -45,6 +45,7 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 | | | |:zero: Uzbek|
 
 * :wrench: : **source language**
+* :arrow_left: RTL languages
 * :bangbang: : _Fixing RTL problems_
 
 ## How we fix RTL problems in code
@@ -52,6 +53,7 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 * Variable that defines if language is RTL: https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L635
 * We add ```{% if is_rtl -%}{{'\U0000200F'}}{% endif -%}``` before lines, you can see an example [here](https://github.com/Xevib/osmbot/pull/131/commits/3bd1c49d03af343aaa6f9539be5600de8a17d07e).
 * ```\U0000200F``` is the [Right-to-left mark](https://en.wikipedia.org/wiki/Right-to-left_mark) that refers to [this Unicode character](http://www.fileformat.info/info/unicode/char/200f/index.htm) that forces RTL direction in strings. You can see more info on [«How to use Unicode controls for bidi text»](https://www.w3.org/International/questions/qa-bidi-unicode-controls).
+* RTL languages are marked with :arrow_left: on the table.
 
 <!--* ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - English ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png) **source language**
 * ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Asturian ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png)

@@ -23,4 +23,4 @@ At the end of tags, you can see **«Download XML»** link. This link shows all t
 ## Screenshots
 
 ## How it works
-Now, ```/raw``` command runs without template: https://github.com/Xevib/osmbot/blob/master/bot/osmbot_blueprint.py#L620
+Now, ```/raw``` command runs without template: https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L586

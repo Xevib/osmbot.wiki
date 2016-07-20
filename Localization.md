@@ -45,7 +45,13 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 | | | |:zero: Uzbek|
 
 * :wrench: : **source language**
-* :bangbang: : _Fixing RTL problems_. See [«How to use Unicode controls for bidi text»](https://www.w3.org/International/questions/qa-bidi-unicode-controls). 
+* :bangbang: : _Fixing RTL problems_
+
+## How we fix RTL problems in code
+* List of RTL languages in this line: https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L37
+* Variable that defines if language is RTL: https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L635
+* We add ```{% if is_rtl -%}{{'\U0000200F'}}{% endif -%}``` before lines, you can see an example [here](https://github.com/Xevib/osmbot/pull/131/commits/3bd1c49d03af343aaa6f9539be5600de8a17d07e).
+* ```\U0000200F``` is the [Right-to-left mark](https://en.wikipedia.org/wiki/Right-to-left_mark) that refers to [this Unicode character](http://www.fileformat.info/info/unicode/char/200f/index.htm) that forces RTL direction in strings. You can see more info on [«How to use Unicode controls for bidi text»](https://www.w3.org/International/questions/qa-bidi-unicode-controls).
 
 <!--* ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - English ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png) **source language**
 * ![100%](https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Progress_bar_100.svg/70px-Progress_bar_100.svg.png) - Asturian ![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Check_green_icon.svg/15px-Check_green_icon.svg.png)

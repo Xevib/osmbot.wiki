@@ -63,5 +63,6 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 * List of RTL languages in this line: https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L37
 * Variable that defines if language is RTL: https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L635
 * We add ```{% if is_rtl -%}{{'\U0000200F'}}{% endif -%}``` before lines, you can see an example [here](https://github.com/Xevib/osmbot/pull/131/commits/3bd1c49d03af343aaa6f9539be5600de8a17d07e).
+* Some strings in RTL need to change its direction to LTR. In this case we use ```{% if is_rtl -%}{{'\U0000200E'}}{% endif -%}```, you can see an example [here](https://github.com/Xevib/osmbot/blob/master/bot/templates/phone_message.md): first get right-alignment and then force phone to get LTR direction. 
 * ```\U0000200F``` is the [Right-to-left mark](https://en.wikipedia.org/wiki/Right-to-left_mark) that refers to [this Unicode character](http://www.fileformat.info/info/unicode/char/200f/index.htm) that forces RTL direction in strings. You can see more info on [«How to use Unicode controls for bidi text»](https://www.w3.org/International/questions/qa-bidi-unicode-controls).
 * RTL languages are marked with :arrow_left: on the table.

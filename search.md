@@ -56,7 +56,7 @@ Following this link, you receive a message with phone number. We get phone numbe
 
 ## Tags with icons
 Results show an emoji if the key=value for the result is defined in [typeemoji.py](https://github.com/Xevib/osmbot/blob/master/bot/typeemoji.py).
-You can see all tags with icon (emoji) on [[/legend - Emojis for each key=value|legend]].
+You can see all tags with icon (emoji) with command ```/legend```, more info on [[/legend - Emojis for each key=value|legend]].
 
 ## Screenshots
 <img src="http://wiki.openstreetmap.org/w/images/thumb/d/d8/Search_osmbot.jpg/360px-Search_osmbot.jpg" width="250">

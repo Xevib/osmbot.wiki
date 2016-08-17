@@ -54,6 +54,8 @@ Following this link, you receive a message with relevant tags. Please see the [[
 ### /phone<_OSM_type_><_OSM_ID_>
 Following this link, you receive a message with phone number. We get phone number from the value in [key:phone](http://wiki.openstreetmap.org/wiki/Key:phone) in OpenStreetMap. If everything it's OK, in smartphones you can press over the phone number to call.
 
+## Tags with icons
+
 ## Screenshots
 <img src="http://wiki.openstreetmap.org/w/images/thumb/d/d8/Search_osmbot.jpg/360px-Search_osmbot.jpg" width="250">
 

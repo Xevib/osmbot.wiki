@@ -18,7 +18,7 @@ Following this link, you receive a message with all data tags in OSM. Please see
 * <_OSM_ID_> refers to unique number to identify an element in OpenStreetMap.
 
 ## Info in details message
-### Info I (only in countries, [admin_level=2](http://wiki.openstreetmap.org/wiki/Tag:boundary%3Dadministrative#admin_level)) or [place=country](http://wiki.openstreetmap.org/wiki/Tag:place%3Dcountry)
+### Info I (only in countries, [admin_level=2](http://wiki.openstreetmap.org/wiki/Tag:boundary%3Dadministrative#admin_level) or [place=country](http://wiki.openstreetmap.org/wiki/Tag:place%3Dcountry))
 * :earth_americas::earth_africa::earth_asia: - Shows the continent where the country is, in translated text from key [is_in:continent=*](http://wiki.openstreetmap.org/wiki/Key:is_in).
 * :triangular_flag_on_post: - Shows a link for Wikimedia Commons flag image. The key in OSM is [flag=*]().
 * :dollar: - Shows the value for key [currency=*](http://wiki.openstreetmap.org/wiki/Key:currency).

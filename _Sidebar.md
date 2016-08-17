@@ -1,9 +1,9 @@
-## [Wiki Home Page](https://github.com/Xevib/osmbot/wiki)
+# [Wiki Home Page](https://github.com/Xevib/osmbot/wiki)
 
-### First steps
+## First steps
 * [[Getting Telegram]]
 
-### Commands
+## Commands
 **Customization and Info Commands**
 * [[/settings - Configure OSMbot|settings]]
 * [[/help - Commands in OSMbot|help]]
@@ -19,9 +19,9 @@
 * [[/details - Info with OSM ID|details]]
 * [[/raw - All raw data with OSM ID|raw]]
 
-### Inline mode
+## Inline mode
 * [[How to use OSMbot inline|inline]]
 
-### Contributions
+## Contributions
 * [[Localization]]
 * [[Add/Update language]]

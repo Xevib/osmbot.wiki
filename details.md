@@ -22,7 +22,7 @@ Following this link, you receive a message with all data tags in OSM. Please see
 * :earth_americas::earth_africa::earth_asia: - Shows the continent where the country is, in translated text from key [is_in:continent=*](http://wiki.openstreetmap.org/wiki/Key:is_in).
 * :triangular_flag_on_post: - Shows a link for Wikimedia Commons flag image. The key in OSM is [flag=*]().
 * :dollar: - Shows the value for key [currency=*](http://wiki.openstreetmap.org/wiki/Key:currency).
-* :globe_with_meridians: - Shows the value for key [timezone=*](http://wiki.openstreetmap.org/wiki/Key:timezone).
+* :clock3::globe_with_meridians: - Shows the value for key [timezone=*](http://wiki.openstreetmap.org/wiki/Key:timezone).
 
 
 ### Info II

@@ -50,7 +50,7 @@ Following this link, you receive a message with all data tags in OSM. Please see
 
 ### Info V
 * :telephone_receiver: - Shows the value for keys [phone=*](http://wiki.openstreetmap.org/wiki/Key:phone) and [contact:phone=*](http://wiki.openstreetmap.org/wiki/Key:contact).
-* :fax: - Shows the value for keys [phone=*](http://wiki.openstreetmap.org/wiki/Key:phone) and [contact:fax=*](http://wiki.openstreetmap.org/wiki/Key:contact).
+* :fax: - Shows the value for keys [fax=*](http://wiki.openstreetmap.org/wiki/Key:phone) and [contact:fax=*](http://wiki.openstreetmap.org/wiki/Key:contact).
 * :email: - Shows the value for keys [email=*](http://wiki.openstreetmap.org/wiki/Key:email) and [contact:email=*](http://wiki.openstreetmap.org/wiki/Key:contact).
 * :earth_africa: - Shows the value for keys [website=*](http://wiki.openstreetmap.org/wiki/Key:website) and [contact:website=*](http://wiki.openstreetmap.org/wiki/Key:contact).
 * :clock330: - Shows the value for key [opening_hours=*](http://wiki.openstreetmap.org/wiki/Key:opening_hours).

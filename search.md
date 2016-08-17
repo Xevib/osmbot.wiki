@@ -55,6 +55,8 @@ Following this link, you receive a message with relevant tags. Please see the [[
 Following this link, you receive a message with phone number. We get phone number from the value in [key:phone](http://wiki.openstreetmap.org/wiki/Key:phone) in OpenStreetMap. If everything it's OK, in smartphones you can press over the phone number to call.
 
 ## Tags with icons
+Results show an emoji if the key=value for the result is defined in [typeemoji.py](https://github.com/Xevib/osmbot/blob/master/bot/typeemoji.py).
+You can see all tags with icon (emoji) on [[/legend - Emojis for each key=value|legend]].
 
 ## Screenshots
 <img src="http://wiki.openstreetmap.org/w/images/thumb/d/d8/Search_osmbot.jpg/360px-Search_osmbot.jpg" width="250">
@@ -63,5 +65,3 @@ Following this link, you receive a message with phone number. We get phone numbe
 **Nominatim** is a search engine for OpenStreetMap data. The bot shows results from Nominatim search. You can see the page [«Nominatim» in OSM wiki](http://wiki.openstreetmap.org/wiki/Nominatim) (documentation) and can report problems with results in [this page](https://nominatim.openstreetmap.org) (button **«About&Help»** on right-top corner).
 
 This is the same search system that uses the official OpenStreetMap webpage: www.openstreetmap.org .
-
-Results show an emoji if the key=value for the result is defined in [typeemoji.py](https://github.com/Xevib/osmbot/blob/master/bot/typeemoji.py).

@@ -1,5 +1,5 @@
 ----
 **OpenStreetMap bot for Telegram**
 
-[The bot](https://telegram.me/osmbot)  | [The channel](https://github.com/Xevib/osmbot)   | [Transifex](https://www.transifex.com/osm-catala/osmbot/)  | [Taginfo](http://taginfo.openstreetmap.org/projects/osmbot#tags)  | [Twitter](https://twitter.com/osmbot_telegram)  | [Storebot](https://storebot.me/bot/osmbot)  
+:mag_right: [The bot](https://telegram.me/osmbot)  | :loudspeaker: [The channel](https://github.com/Xevib/osmbot)   | :speech_balloon:  [Transifex](https://www.transifex.com/osm-catala/osmbot/)  | :bookmark: [Taginfo](http://taginfo.openstreetmap.org/projects/osmbot#tags)  | :baby_chick: [Twitter](https://twitter.com/osmbot_telegram)  | :star: [Storebot](https://storebot.me/bot/osmbot)  
 --------|----------|---------|---------|---------|--------

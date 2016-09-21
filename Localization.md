@@ -22,18 +22,18 @@ Now, team managers of project in Transifex will accept your request, and send yo
 * The last four strings are used on StoreBot webpage: https://storebot.me/bot/osmbot . 
 
 ## State of translations
-Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update: 8/12/16). You can view [languages that work now (in the code)](https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L28).
+Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update: 9/21/16). You can view [languages that work now (in the code)](https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L28).
 
 |[Germanic](https://en.wikipedia.org/wiki/Germanic_languages)|[Romance](https://en.wikipedia.org/wiki/Romance_languages)|[Slavic](https://en.wikipedia.org/wiki/Slavic_languages)|Other|
 |------------------|-----------------|----------------|-----------------|
-|:keycap_ten: English:wrench: :heavy_check_mark:|:keycap_ten: Asturian :heavy_check_mark:|:keycap_ten: Czech :heavy_check_mark:|:keycap_ten: Chinese (CN) :heavy_check_mark:|
-|:keycap_ten: Dutch :heavy_check_mark:|:keycap_ten: Catalan :heavy_check_mark:|:keycap_ten: Polish :heavy_check_mark:|:keycap_ten: Chinese (HK) :heavy_check_mark:|
-|:keycap_ten: Swedish :heavy_check_mark:|:keycap_ten: Cat. (Valencian) :heavy_check_mark:|:keycap_ten: Russian :heavy_check_mark:|:keycap_ten: Chinese (TW) :heavy_check_mark:|
+|:keycap_ten: English:wrench: :heavy_check_mark:|:nine: Asturian :heavy_check_mark:|:keycap_ten: Czech :heavy_check_mark:|:keycap_ten: Chinese (CN) :heavy_check_mark:|
+|:nine: Dutch :heavy_check_mark:|:keycap_ten: Catalan :heavy_check_mark:|:keycap_ten: Polish :heavy_check_mark:|:keycap_ten: Chinese (HK) :heavy_check_mark:|
+|:nine: Swedish :heavy_check_mark:|:keycap_ten: Cat. (Valencian) :heavy_check_mark:|:keycap_ten: Russian :heavy_check_mark:|:keycap_ten: Chinese (TW) :heavy_check_mark:|
 |:nine: German :heavy_check_mark:|:keycap_ten: Italian :heavy_check_mark:|:keycap_ten: Slovak :heavy_check_mark:|:keycap_ten: Hungarian :heavy_check_mark:|
-|:zero: Danish|:keycap_ten: Portuguese :heavy_check_mark:|:keycap_ten: Ukrainian :heavy_check_mark:|:keycap_ten: Japanese :heavy_check_mark:|
+|:zero: Danish|:keycap_ten: Portuguese :heavy_check_mark:|:nine: Ukrainian :heavy_check_mark:|:nine: Japanese :heavy_check_mark:|
 | |:keycap_ten: Spanish :heavy_check_mark:| |:keycap_ten: Persian (IR):bangbang::arrow_left:  :heavy_check_mark:|
-| |:nine: French :heavy_check_mark:| |:keycap_ten: Vietnamese :heavy_check_mark:|
-| |:nine: Galician :heavy_check_mark:| |:nine: Basque :heavy_check_mark: |
+| |:nine: French :heavy_check_mark:| |:nine: Vietnamese :heavy_check_mark:|
+| |:keycap_ten: Galician :heavy_check_mark:| |:eight: Basque :heavy_check_mark: |
 | |:eight: Portuguese (BR)| |:two: Esperanto|
 | |:zero: Spanish (LA)| |:zero:  Arabic :arrow_left: |
 | | | |:zero: Acoli|

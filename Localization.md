@@ -41,6 +41,8 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 | | | |:zero: Finnish|
 | | | |:zero: Greek|
 | | | |:zero: Indonesian|
+| | | |:zero: Kannada|
+| | | |:zero: Khmer|
 | | | |:zero: Korean|
 | | | |:zero: Malayalam|
 | | | |:zero: Uzbek|

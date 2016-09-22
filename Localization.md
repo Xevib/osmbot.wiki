@@ -34,14 +34,14 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 | |:keycap_ten: Spanish :heavy_check_mark:| |:keycap_ten: Persian (IR):bangbang::arrow_left:  :heavy_check_mark:|
 | |:nine: French :heavy_check_mark:| |:nine: Vietnamese :heavy_check_mark:|
 | |:keycap_ten: Galician :heavy_check_mark:| |:eight: Basque :heavy_check_mark: |
-| |:eight: Portuguese (BR)| |:two: Esperanto|
-| |:zero: Spanish (LA)| |:zero:  Arabic :arrow_left: |
+| |:eight: Portuguese (BR)| |:two: Kannada|
+| |:zero: Spanish (LA)| |:two: Esperanto|
+| | | |:zero: Arabic :arrow_left: |
 | | | |:zero: Acoli|
 | | | |:zero: Albanian|
 | | | |:zero: Finnish|
 | | | |:zero: Greek|
 | | | |:zero: Indonesian|
-| | | |:zero: Kannada|
 | | | |:zero: Khmer|
 | | | |:zero: Korean|
 | | | |:zero: Malayalam|

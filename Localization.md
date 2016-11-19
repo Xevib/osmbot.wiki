@@ -28,7 +28,7 @@ Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update
 |------------------|-----------------|----------------|-----------------|
 |:keycap_ten: English:wrench: :heavy_check_mark:|:nine: Asturian :heavy_check_mark:|:keycap_ten: Czech :heavy_check_mark:|:keycap_ten: Chinese (CN) :heavy_check_mark:|
 |:nine: Dutch :heavy_check_mark:|:keycap_ten: Catalan :heavy_check_mark:|:keycap_ten: Polish :heavy_check_mark:|:keycap_ten: Chinese (HK) :heavy_check_mark:|
-|:nine: Swedish :heavy_check_mark:|:keycap_ten: Cat. (Valencian) :heavy_check_mark:|:keycap_ten: Russian :heavy_check_mark:|:keycap_ten: Chinese (TW) :heavy_check_mark:|
+|:keycap_ten: Swedish :heavy_check_mark:|:keycap_ten: Cat. (Valencian) :heavy_check_mark:|:keycap_ten: Russian :heavy_check_mark:|:keycap_ten: Chinese (TW) :heavy_check_mark:|
 |:nine: German :heavy_check_mark:|:keycap_ten: Italian :heavy_check_mark:|:keycap_ten: Slovak :heavy_check_mark:|:keycap_ten: Hungarian :heavy_check_mark:|
 |:zero: Danish|:keycap_ten: Portuguese :heavy_check_mark:|:keycap_ten: Ukrainian :heavy_check_mark:|:nine: Japanese :heavy_check_mark:|
 | |:keycap_ten: Spanish :heavy_check_mark:| |:keycap_ten: Persian (IR):bangbang::arrow_left:  :heavy_check_mark:|

@@ -22,7 +22,7 @@ Now, team managers of project in Transifex will accept your request, and send yo
 * The last four strings are used on StoreBot webpage: https://storebot.me/bot/osmbot . 
 
 ## State of translations
-Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update: 11/17/16). You can view [languages that work now (in the code)](https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L28).
+Languages with icon :heavy_check_mark: , now are working on @OSMbot (last update: 11/19/16). You can view [languages that work now (in the code)](https://github.com/Xevib/osmbot/blob/master/bot/osmbot.py#L28).
 
 |[Germanic](https://en.wikipedia.org/wiki/Germanic_languages)|[Romance](https://en.wikipedia.org/wiki/Romance_languages)|[Slavic](https://en.wikipedia.org/wiki/Slavic_languages)|Other|
 |------------------|-----------------|----------------|-----------------|
